@@ -1,0 +1,214 @@
+/* ============================================================
+   BBs Solutions - Builder & AI Platform Gids
+   Gedeelde stylesheet - alle paginas
+   Breakpoints: desktop / laptop / tablet / mobiel / smartwatch
+   ============================================================ */
+
+:root {
+  --bg: #0b1020;
+  --bg-2: #111936;
+  --card: #16204a;
+  --card-2: #1c2856;
+  --tekst: #eef2ff;
+  --muted: #aab4d4;
+  --accent: #4da3ff;
+  --accent-2: #7c5cff;
+  --groen: #2fd08a;
+  --oranje: #ff9f43;
+  --rood: #ff5d73;
+  --rand: rgba(255,255,255,.12);
+  --radius: 18px;
+  --maxw: 1100px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+  color: var(--tekst);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- Navigatie ---------- */
+.topnav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(11,16,32,.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rand);
+}
+.topnav-inner {
+  max-width: var(--maxw); margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  padding: 10px 16px;
+}
+.brand {
+  font-weight: 800; letter-spacing: .5px; color: var(--tekst);
+  margin-right: auto; font-size: 1rem; white-space: nowrap;
+}
+.brand span { color: var(--accent); }
+.topnav a.navlink {
+  color: var(--muted); padding: 6px 10px; border-radius: 10px;
+  font-size: .85rem; white-space: nowrap;
+}
+.topnav a.navlink:hover, .topnav a.navlink.actief {
+  color: var(--tekst); background: var(--card); text-decoration: none;
+}
+
+/* ---------- Layout ---------- */
+main { max-width: var(--maxw); margin: 0 auto; padding: 24px 16px 60px; }
+
+.hero {
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--card) 0%, var(--card-2) 100%);
+  border: 1px solid var(--rand);
+  padding: 40px 32px;
+  margin-bottom: 28px;
+}
+.hero h1 { font-size: clamp(1.5rem, 4vw, 2.6rem); line-height: 1.2; margin-bottom: 12px; }
+.hero p { color: var(--muted); max-width: 60ch; }
+.badgeregel { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.badge {
+  background: rgba(77,163,255,.14); color: var(--accent);
+  border: 1px solid rgba(77,163,255,.35);
+  padding: 4px 12px; border-radius: 999px; font-size: .78rem;
+}
+.badge.groen { background: rgba(47,208,138,.12); color: var(--groen); border-color: rgba(47,208,138,.35); }
+.badge.oranje { background: rgba(255,159,67,.12); color: var(--oranje); border-color: rgba(255,159,67,.35); }
+.badge.rood { background: rgba(255,93,115,.12); color: var(--rood); border-color: rgba(255,93,115,.35); }
+
+h2 { font-size: clamp(1.2rem, 3vw, 1.7rem); margin: 36px 0 14px; }
+h3 { font-size: 1.05rem; margin: 22px 0 8px; color: var(--accent); }
+p { margin-bottom: 12px; }
+p, li { color: var(--tekst); }
+.muted { color: var(--muted); }
+
+/* ---------- Kaarten / grids ---------- */
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.kaart {
+  background: var(--card); border: 1px solid var(--rand);
+  border-radius: var(--radius); padding: 20px;
+}
+.kaart h4 { margin-bottom: 8px; font-size: 1rem; }
+.kaart p, .kaart ul { color: var(--muted); font-size: .92rem; }
+.kaart ul { padding-left: 18px; }
+.kaart li { margin-bottom: 6px; color: var(--muted); }
+.kaart .prijs { color: var(--groen); font-weight: 700; margin-top: 10px; display: block; }
+
+/* ---------- Swipe-secties (subpaginas) ---------- */
+.swipe-wrap { position: relative; overflow: hidden; border-radius: var(--radius); }
+.swipe-spoor {
+  display: flex; transition: transform .45s cubic-bezier(.22,.61,.36,1);
+  touch-action: pan-y;
+}
+.subpagina {
+  flex: 0 0 100%; min-width: 100%;
+  background: var(--card); border: 1px solid var(--rand);
+  border-radius: var(--radius); padding: 28px 28px 56px;
+}
+.subpagina h3 { margin-top: 0; font-size: 1.25rem; color: var(--tekst); }
+.subpagina .subnr { color: var(--accent); font-size: .8rem; letter-spacing: 2px; text-transform: uppercase; display: block; margin-bottom: 8px; }
+
+.swipe-ui { display: flex; align-items: center; justify-content: space-between; margin: 14px 4px; gap: 10px; }
+.swipe-ui .teller { color: var(--muted); font-size: .85rem; }
+.knop {
+  background: var(--accent); color: #06122a; border: none;
+  padding: 10px 18px; border-radius: 12px; font-weight: 700; cursor: pointer;
+  font-size: .9rem;
+}
+.knop.secundair { background: var(--card-2); color: var(--tekst); border: 1px solid var(--rand); }
+.knop:hover { filter: brightness(1.1); }
+
+.punten { display: grid; gap: 8px; margin: 14px 0; }
+.punt {
+  background: var(--card-2); border-left: 4px solid var(--accent);
+  padding: 10px 14px; border-radius: 10px; font-size: .92rem; color: var(--tekst);
+}
+.punt.groen { border-left-color: var(--groen); }
+.punt.oranje { border-left-color: var(--oranje); }
+.punt.rood { border-left-color: var(--rood); }
+
+/* ---------- Tabellen ---------- */
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: .9rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rand); }
+th { color: var(--accent); font-size: .8rem; text-transform: uppercase; letter-spacing: 1px; }
+td { color: var(--muted); }
+tr td:first-child { color: var(--tekst); font-weight: 600; }
+
+/* ---------- Voortgang / CTA ---------- */
+.cta {
+  margin-top: 36px; padding: 28px; border-radius: var(--radius);
+  background: linear-gradient(135deg, rgba(77,163,255,.18), rgba(124,92,255,.18));
+  border: 1px solid rgba(124,92,255,.4);
+}
+.cta h2 { margin-top: 0; }
+
+footer {
+  border-top: 1px solid var(--rand); margin-top: 50px;
+  padding: 24px 16px 40px; text-align: center; color: var(--muted); font-size: .85rem;
+}
+
+code { background: var(--bg); border: 1px solid var(--rand); padding: 1px 6px; border-radius: 6px; font-size: .85em; }
+
+/* ============================================================
+   RESPONSIVE BREAKPOINTS
+   ============================================================ */
+
+/* Laptop / kleine desktop */
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding: 32px 24px; }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .subpagina { padding: 22px 18px 52px; }
+  .topnav a.navlink { padding: 6px 8px; font-size: .78rem; }
+}
+
+/* Mobiel */
+@media (max-width: 480px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  main { padding: 16px 10px 48px; }
+  .hero { padding: 24px 16px; }
+  .topnav-inner { padding: 8px 10px; overflow-x: auto; flex-wrap: nowrap; }
+  .knop { padding: 10px 14px; }
+  table { font-size: .82rem; }
+  th, td { padding: 8px 8px; }
+}
+
+/* Smartwatch (zeer klein, ca. 200px beeld) */
+@media (max-width: 240px) {
+  :root { --radius: 10px; }
+  body { font-size: .78rem; line-height: 1.45; }
+  .topnav-inner { padding: 6px 4px; gap: 2px; }
+  .brand { font-size: .7rem; }
+  .topnav a.navlink { font-size: .6rem; padding: 4px 5px; }
+  main { padding: 8px 6px 32px; }
+  .hero, .kaart, .subpagina, .cta { padding: 12px 10px; border-radius: 10px; }
+  .hero h1 { font-size: .95rem; }
+  h2 { font-size: .9rem; margin: 18px 0 8px; }
+  h3 { font-size: .8rem; }
+  .badge { font-size: .55rem; padding: 2px 7px; }
+  .knop { font-size: .65rem; padding: 8px 10px; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; gap: 8px; }
+  table { font-size: .6rem; }
+  th, td { padding: 4px 4px; }
+  .punt { font-size: .7rem; padding: 6px 8px; }
+  .swipe-ui { flex-direction: column; }
+  .subpagina h3 { font-size: .85rem; }
+  footer { font-size: .6rem; padding: 12px 6px 20px; }
+}
