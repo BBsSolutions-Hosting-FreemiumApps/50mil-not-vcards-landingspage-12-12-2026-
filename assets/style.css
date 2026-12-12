@@ -212,3 +212,137 @@ code { background: var(--bg); border: 1px solid var(--rand); padding: 1px 6px; b
   .subpagina h3 { font-size: .85rem; }
   footer { font-size: .6rem; padding: 12px 6px 20px; }
 }
+
+   DEMO-COMPONENTEN VCARD (fase 1, chat 8)
+   Alleen nieuwe BEM-class-namen; bestaande tokens en
+   class-namen hierboven zijn ongewijzigd.
+   ============================================================ */
+.demo-sectie { margin-top: 36px; }
+
+.vcard-demo__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.vcard-demo__form {
+  background: var(--card);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.vcard-demo__veld { display: grid; gap: 4px; }
+
+.vcard-demo__label {
+  font-size: .78rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.vcard-demo__input {
+  background: var(--bg);
+  color: var(--tekst);
+  border: 1px solid var(--rand);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: .9rem;
+  width: 100%;
+}
+
+.vcard-demo__input:focus { outline: 2px solid var(--accent); }
+
+.vcard-demo__input[type="color"] {
+  padding: 2px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.vcard-demo__preview { display: grid; gap: 12px; align-content: start; }
+
+.vcard-demo__weergaven { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.vcard-demo__weergave-knop.actief {
+  background: var(--accent);
+  color: #06122a;
+  border-color: var(--accent);
+}
+
+.vcard-demo__stage {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 100%;
+  transition: max-width .3s ease;
+}
+
+.vcard-demo__stage--mobiel { max-width: 360px; }
+
+.vcard-demo__stage--smartwatch { max-width: 200px; }
+
+.vcard-kaart {
+  background: var(--card);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.vcard-kaart__foto {
+  height: 90px;
+  background: linear-gradient(135deg, var(--vcard-primair, var(--accent)), var(--accent-2));
+}
+
+.vcard-kaart__body { padding: 16px; }
+
+.vcard-kaart__naam { font-size: 1.1rem; font-weight: 700; color: var(--tekst); }
+
+.vcard-kaart__functie, .vcard-kaart__bedrijf { color: var(--muted); font-size: .9rem; }
+
+.vcard-kaart__contact { margin-top: 10px; display: grid; gap: 4px; font-size: .9rem; }
+
+.vcard-kaart__contact a { color: var(--vcard-primair, var(--accent)); word-break: break-all; }
+
+.vcard-kaart__socials { margin-top: 8px; font-size: .85rem; color: var(--vcard-accent, var(--accent-2)); }
+
+.vcard-demo__qr {
+  background: var(--card);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.vcard-demo__qr-afbeelding {
+  width: 180px;
+  height: 180px;
+  image-rendering: pixelated;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.vcard-demo__link {
+  font-size: .8rem;
+  color: var(--muted);
+  word-break: break-all;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .vcard-demo__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 240px) {
+  .vcard-kaart__foto { height: 48px; }
+  .vcard-kaart__body { padding: 10px; }
+  .vcard-kaart__naam { font-size: .85rem; }
+  .vcard-demo__qr-afbeelding { width: 120px; height: 120px; }
+  .vcard-demo__form { padding: 12px; }
+  .vcard-demo__weergave-knop { font-size: .6rem; padding: 6px 8px; }
+}

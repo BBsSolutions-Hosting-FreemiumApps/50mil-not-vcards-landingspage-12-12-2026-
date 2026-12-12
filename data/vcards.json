@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "titel": "Digitale Vcards - BBs Solutions",
+    "description": "Digitale visitekaartjes van BBs Solutions: de basic vcard en de superversie met live AI-demo's.",
+    "navActief": "vcards"
+  },
+  "hero": {
+    "h1": "Digitale visitekaartjes die altijd actueel zijn",
+    "tekst": "Een papieren visitekaartje raakt zoek en is gedateerd zodra uw rol wijzigt. Een digitaal visitekaartje van BBs Solutions staat live online, werkt op elk apparaat en blijft altijd actueel. Wij leveren twee varianten: de basic vcard en de superversie met live AI-demo's.",
+    "badges": [
+      { "tekst": "Basic: 35 euro eenmalig", "kleur": "groen" },
+      { "tekst": "Hosting: 17,50 euro per jaar", "kleur": "" },
+      { "tekst": "Superversie met AI-demo's", "kleur": "" },
+      { "tekst": "Altijd actueel", "kleur": "" }
+    ]
+  },
+  "swipe": [
+    {
+      "nr": "Subpagina 1 van 4",
+      "titel": "De basic vcard",
+      "blokken": [
+        {
+          "type": "paragraaf",
+          "tekst": "De basic vcard is een verzorgd digitaal visitekaartje: uw naam, functie, contactgegevens, links naar social media en een portret, op een snelle, responsieve pagina die werkt op desktop, tablet, mobiel en zelfs smartwatch. U deelt hem via een korte link of QR-code."
+        },
+        {
+          "type": "punten",
+          "items": [
+            { "tekst": "Eenmalig 35 euro, hosting 17,50 euro per jaar, samen 47,50 euro", "kleur": "groen" },
+            { "tekst": "Zelf hosten en aanpassen behoort tot de mogelijkheden", "kleur": "groen" },
+            { "tekst": "Wijzigingen in contactgegevens zijn direct zichtbaar voor iedereen met uw link", "kleur": "" },
+            { "tekst": "Uitgebreid met kleuren en stijl van uw eigen merk", "kleur": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "Subpagina 2 van 4",
+      "titel": "De superversie met live AI-demo's",
+      "blokken": [
+        {
+          "type": "paragraaf",
+          "tekst": "De superversie van 350 euro voegt een live AI-demo toe aan uw visitekaartje: een werkende toepassing die uw bezoekers ter plekke laat zien wat u doet. Een klein werkend offerteformulier, een korte chat, een prijscalculatie of een andere demo die uw vakmanschap direct demonstreert."
+        },
+        {
+          "type": "punten",
+          "items": [
+            { "tekst": "Zichtbaar verschil: bezoekers ervaren uw dienst in plaats van lezen erover", "kleur": "" },
+            { "tekst": "Instap naar onze agencydiensten: de kaart groeit mee met uw organisatie", "kleur": "" },
+            { "tekst": "Techniek en hosting volledig door ons verzorgd", "kleur": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "Subpagina 3 van 4",
+      "titel": "Waarom een digitale vcard werkt",
+      "blokken": [
+        {
+          "type": "lijst",
+          "items": [
+            "Altijd bereikbaar: één link of QR-code op elk medium, van mailhandtekening tot reclamefolder.",
+            "Altijd actueel: wijzigt uw nummer of functie, dan past u de kaart aan en heeft iedereen meteen de juiste gegevens.",
+            "Meetbaar: u ziet hoe vaak uw kaart wordt geopend en welke links worden gebruikt.",
+            "Verder te bouwen: de kaart is uit te breiden naar een volledige website wanneer u eraan toe bent."
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "Subpagina 4 van 4",
+      "titel": "Zo verloopt de samenwerking",
+      "blokken": [
+        {
+          "type": "lijst",
+          "items": [
+            "Stap 1. U levert foto, gegevens en huisstijl; wij adviseren over invulling.",
+            "Stap 2. Binnen enkele werkdagen staat uw kaart online op een eigen adres.",
+            "Stap 3. Bij de superversie bouwen wij de live AI-demo die bij uw dienst past.",
+            "Stap 4. U ontvangt de QR-code en de link, klaar om te delen.",
+            "Stap 5. Wij houden de kaart technisch bij; u laat ons weten wat wijzigt."
+          ]
+        }
+      ]
+    }
+  ],
+  "secties": [
+    {
+      "type": "demo",
+      "id": "vcard-demo",
+      "demo": "vcard"
+    }
+  ],
+  "cta": {
+    "h2": "Uw digitale visitekaartje aanvragen?",
+    "tekst": "Stuur uw gegevens door en ontvang binnen enkele werkdagen een werkende vcard om te beoordelen.",
+    "knopLabel": "Vraag uw vcard aan",
+    "knopLink": "mailto:info@bbss.pro"
+  },
+  "footer": {
+    "tekst": "BBs Solutions — Slim werken met AI, ingericht en bijgehouden. Alle rechten voorbehouden."
+  }
+}
