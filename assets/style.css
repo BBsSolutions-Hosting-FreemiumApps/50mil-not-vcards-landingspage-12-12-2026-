@@ -213,7 +213,6 @@ code { background: var(--bg); border: 1px solid var(--rand); padding: 1px 6px; b
   footer { font-size: .6rem; padding: 12px 6px 20px; }
 }
 
-/* ============================================================
    DEMO-COMPONENTEN VCARD (fase 1, chat 8)
    Alleen nieuwe BEM-class-namen; bestaande tokens en
    class-namen hierboven zijn ongewijzigd.
