@@ -1,0 +1,31 @@
+{
+  "demo": "vcard",
+  "sectie": {
+    "titel": "QR-generator: stel uw digitale kaart live samen",
+    "intro": "Vul uw gegevens in en bekijk direct hoe uw digitale visitekaartje eruitziet. De QR-code verwijst naar uw kaartlink. Alles werkt lokaal in uw browser, zonder server."
+  },
+  "velden": [
+    { "id": "naam", "label": "Naam", "type": "text", "standaard": "Jan Jansen" },
+    { "id": "functie", "label": "Functie", "type": "text", "standaard": "Ondernemer" },
+    { "id": "bedrijf", "label": "Bedrijf", "type": "text", "standaard": "BBs Solutions" },
+    { "id": "email", "label": "E-mail", "type": "email", "standaard": "info@bbss.pro" },
+    { "id": "telefoon", "label": "Telefoon", "type": "tel", "standaard": "06 12345678" },
+    { "id": "website", "label": "Website", "type": "url", "standaard": "https://www.bbss.pro" },
+    { "id": "socials", "label": "Socials (gebruikersnaam)", "type": "text", "standaard": "bbssolutions" },
+    { "id": "kleurPrimair", "label": "Kleur van de kaart", "type": "color", "standaard": "#4da3ff" },
+    { "id": "kleurAccent", "label": "Accentkleur", "type": "color", "standaard": "#7c5cff" },
+    { "id": "fotoKleur", "label": "Profielfoto als kleurvlak", "type": "color", "standaard": "#2fd08a" }
+  ],
+  "linkPattern": "https://vcards.bbss.pro/kaart/",
+  "weergaven": [
+    { "id": "desktop", "label": "Desktop", "breedte": "100%" },
+    { "id": "mobiel", "label": "Mobiel", "breedte": "360px" },
+    { "id": "smartwatch", "label": "Smartwatch", "breedte": "200px" }
+  ],
+  "teksten": {
+    "kaartLabel": "Live voorbeeld",
+    "qrLabel": "Uw QR-code",
+    "linkLabel": "Kaartlink",
+    "weergaveLabel": "Weergave"
+  }
+}
